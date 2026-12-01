@@ -1,9 +1,9 @@
 {
-  "total_citations": 303,
+  "total_citations": 304,
   "h_index": 5,
   "papers": {
     "Hello again! llm-powered personalized agent for long-term dialogue": {
-      "citations": 228,
+      "citations": 229,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8RnQ3EEAAAAJ&citation_for_view=8RnQ3EEAAAAJ:d1gkVwhDpl0C",
       "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15635492636491334896",
@@ -89,11 +89,11 @@
   },
   "citation_summary": {
     "total_papers": 12,
-    "total_citations": 303,
+    "total_citations": 304,
     "highly_cited_papers": [
       {
         "title": "Hello again! llm-powered personalized agent for long-term dialogue",
-        "citations": 228,
+        "citations": 229,
         "year": 2025
       },
       {
@@ -150,7 +150,7 @@
       },
       {
         "title": "Hello again! llm-powered personalized agent for long-term dialogue",
-        "citations": 228,
+        "citations": 229,
         "year": 2025
       },
       {
@@ -301,6 +301,10 @@
     {
       "date": "2026-11",
       "citations": 303
+    },
+    {
+      "date": "2026-12",
+      "citations": 304
     }
   ],
   "github_stars": {
@@ -309,5 +313,5 @@
     "Syuchin/MARS-Bench": 3,
     "randomtutu/FinSearchComp": 20
   },
-  "last_updated": "2026-11-28T09:51:14.039854"
+  "last_updated": "2026-12-01T18:43:51.115013"
 }
