@@ -1,16 +1,16 @@
 {
-  "total_citations": 304,
+  "total_citations": 308,
   "h_index": 5,
   "papers": {
     "Hello again! llm-powered personalized agent for long-term dialogue": {
-      "citations": 229,
+      "citations": 231,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8RnQ3EEAAAAJ&citation_for_view=8RnQ3EEAAAAJ:d1gkVwhDpl0C",
       "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15635492636491334896",
       "citation_id": "8RnQ3EEAAAAJ:d1gkVwhDpl0C"
     },
     "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning": {
-      "citations": 52,
+      "citations": 53,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8RnQ3EEAAAAJ&citation_for_view=8RnQ3EEAAAAJ:zYLM7Y9cAGgC",
       "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6089271650791707487,14375694688195350503",
@@ -23,19 +23,19 @@
       "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9979196360377862075",
       "citation_id": "8RnQ3EEAAAAJ:qjMakFHDy7sC"
     },
+    "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning, 2025a": {
+      "citations": 6,
+      "year": 2026,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8RnQ3EEAAAAJ&citation_for_view=8RnQ3EEAAAAJ:roLk4NBRz8UC",
+      "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2617473517591552622",
+      "citation_id": "8RnQ3EEAAAAJ:roLk4NBRz8UC"
+    },
     "Cryptox: Compositional reasoning evaluation of large language models": {
       "citations": 5,
       "year": 2025,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8RnQ3EEAAAAJ&citation_for_view=8RnQ3EEAAAAJ:u-x6o8ySG0sC",
       "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6500763536884533109",
       "citation_id": "8RnQ3EEAAAAJ:u-x6o8ySG0sC"
-    },
-    "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning, 2025a": {
-      "citations": 5,
-      "year": 2026,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8RnQ3EEAAAAJ&citation_for_view=8RnQ3EEAAAAJ:roLk4NBRz8UC",
-      "citation_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2617473517591552622",
-      "citation_id": "8RnQ3EEAAAAJ:roLk4NBRz8UC"
     },
     "DiscoX: Benchmarking Discourse-Level Translation task in Expert Domains": {
       "citations": 3,
@@ -89,16 +89,16 @@
   },
   "citation_summary": {
     "total_papers": 12,
-    "total_citations": 304,
+    "total_citations": 308,
     "highly_cited_papers": [
       {
         "title": "Hello again! llm-powered personalized agent for long-term dialogue",
-        "citations": 229,
+        "citations": 231,
         "year": 2025
       },
       {
         "title": "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning",
-        "citations": 52,
+        "citations": 53,
         "year": 2025
       },
       {
@@ -107,20 +107,20 @@
         "year": 2025
       },
       {
+        "title": "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning, 2025a",
+        "citations": 6,
+        "year": 2026
+      },
+      {
         "title": "Cryptox: Compositional reasoning evaluation of large language models",
         "citations": 5,
         "year": 2025
-      },
-      {
-        "title": "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning, 2025a",
-        "citations": 5,
-        "year": 2026
       }
     ],
     "recent_papers": [
       {
         "title": "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning, 2025a",
-        "citations": 5,
+        "citations": 6,
         "year": 2026
       },
       {
@@ -150,12 +150,12 @@
       },
       {
         "title": "Hello again! llm-powered personalized agent for long-term dialogue",
-        "citations": 229,
+        "citations": 231,
         "year": 2025
       },
       {
         "title": "Finsearchcomp: Towards a realistic, expert-level evaluation of financial search and reasoning",
-        "citations": 52,
+        "citations": 53,
         "year": 2025
       },
       {
@@ -304,7 +304,7 @@
     },
     {
       "date": "2026-12",
-      "citations": 304
+      "citations": 308
     }
   ],
   "github_stars": {
@@ -313,5 +313,5 @@
     "Syuchin/MARS-Bench": 3,
     "randomtutu/FinSearchComp": 20
   },
-  "last_updated": "2026-12-04T13:38:41.913326"
+  "last_updated": "2026-12-07T00:27:49.683831"
 }
