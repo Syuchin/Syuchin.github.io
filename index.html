@@ -8,7 +8,7 @@
   <meta name="keywords" content="Chenghao Yang, USTC, LLM Evaluation, Agent Evaluation, Academic Homepage">
   <meta name="author" content="Chenghao Yang">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#f6f5f2">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://syuchin.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Chenghao Yang">
@@ -25,8 +25,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("theme-preference");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (_) {}
+    })();
+  </script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -49,127 +59,149 @@
   </script>
 </head>
 <body class="page-home">
+  <canvas class="bg-field" data-bg-field aria-hidden="true"></canvas>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <header class="site-header" data-site-header>
-    <div class="nav-shell">
-      <a class="brand" href="index.html">Chenghao Yang</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
-        <span class="visually-hidden">Toggle navigation</span>
-        <span class="nav-toggle-bars" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary" data-site-nav>
-        <ul class="site-nav-list">
-          <li><a class="nav-link" href="#overview" data-section-link>Overview</a></li>
-          <li><a class="nav-link" href="#news" data-section-link>News</a></li>
-          <li><a class="nav-link" href="#publications" data-section-link>Publications</a></li>
-          <li><a class="nav-link" href="#experience" data-section-link>Experience</a></li>
-          <li><a class="nav-link" href="#awards" data-section-link>Awards</a></li>
-          <li><a class="nav-link" href="trends.html">Trends</a></li>
-        </ul>
+  <header class="floating-header" data-site-header>
+    <div class="nav-pill-shell">
+      <a class="nav-brand" href="#overview" aria-label="Chenghao Yang Home">
+        <span>Chenghao Yang</span>
+      </a>
+
+      <nav class="pill-nav" id="site-nav" aria-label="Primary" data-site-nav>
+        <div class="pill-nav-track" data-nav-track>
+          <span class="pill-indicator" data-nav-indicator aria-hidden="true"></span>
+          <a class="pill-link is-active" href="#overview" data-section-link>Overview</a>
+          <a class="pill-link" href="#news" data-section-link>News</a>
+          <a class="pill-link" href="#publications" data-section-link>Publications</a>
+          <a class="pill-link" href="#experience" data-section-link>Career</a>
+          <a class="pill-link pill-link-ext" href="trends.html">Trends <span aria-hidden="true">&nearr;</span></a>
+        </div>
       </nav>
+
+      <div class="nav-controls">
+        <button class="icon-btn" type="button" aria-label="Toggle color theme" data-theme-toggle>
+          <i class="fa-regular fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-regular fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn nav-menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="visually-hidden">Toggle navigation</span>
+          <span class="burger" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="site-shell">
-    <aside class="left-rail">
-      <div class="rail-stack">
-        <img class="rail-photo" src="data/profile.jpg" alt="Portrait of Chenghao Yang" width="124" height="124">
-        <h1 class="rail-name">Chenghao Yang</h1>
-        <p class="rail-role">M.Eng. Student</p>
-        <p class="rail-summary">Research on evaluation of LLMs and LLM-based agents.</p>
+  <main id="main-content">
+    <section class="hero-stage" id="overview">
+      <div class="container">
+        <div class="hero-layout reveal-up" style="--d: 0ms;">
+          <div class="hero-main">
+            <h1 class="hero-name">Chenghao Yang</h1>
+            <p class="hero-subtitle">
+              M.Eng. Student, <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China</a>
+            </p>
+
+            <div class="hero-bio">
+              <p>
+                My research focuses on evaluation of large language models and LLM-based agents. I believe that good evaluation should go beyond ranking &mdash; it should reflect how models are actually used and reveal where they fall short in realistic settings, such as multi-turn dialogue, agentic tasks, and multimodal reasoning.
+              </p>
+              <p>
+                I am currently at
+                <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">USTC</a>, advised by
+                <a href="https://scholar.google.com/citations?user=JZjOMdsAAAAJ" target="_blank" rel="noopener">Prof. Qi Chu</a>
+                and
+                <a href="https://scholar.google.com/citations?hl=en&amp;user=7620QAMAAAAJ" target="_blank" rel="noopener">Prof. Nenghai Yu</a>,
+                and a research intern on the Cowork team at
+                <a href="https://humanlaya.com/" target="_blank" rel="noopener">HumanLaya</a> (Mar. 2026 &ndash; Present), supervised by
+                <a href="https://randomtutu.github.io/" target="_blank" rel="noopener">Zhoufutu Wen</a>, working on frontier data research.
+                Previously, I was an algorithm intern at ByteDance Seed (Nov. 2024 &ndash; Dec. 2025), working on the Seed-Evaluation team.
+              </p>
+              <p>
+                Feel free to reach out if you are interested in collaboration.
+              </p>
+            </div>
+
+            <div class="hero-actions" aria-label="Profile links">
+              <a class="action-btn action-primary" href="mailto:yangchenghao@mail.ustc.edu.cn">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Email</span>
+              </a>
+              <a class="action-btn" href="https://scholar.google.com/citations?user=8RnQ3EEAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                <span>Google Scholar</span>
+              </a>
+              <a class="action-btn" href="https://github.com/Syuchin" target="_blank" rel="noopener">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a class="action-btn" href="trends.html">
+                <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                <span>Citation Trends</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-side" aria-label="Portrait and quick facts">
+            <img class="hero-photo" src="data/profile.jpg" alt="Portrait of Chenghao Yang" width="128" height="128">
+            <dl class="quick-facts">
+              <div>
+                <dt>Affiliation</dt>
+                <dd>USTC, Cyberspace Security</dd>
+              </div>
+              <div>
+                <dt>Advisors</dt>
+                <dd>
+                  <a href="https://scholar.google.com/citations?user=JZjOMdsAAAAJ" target="_blank" rel="noopener">Prof. Qi Chu</a>,
+                  <a href="https://scholar.google.com/citations?hl=en&amp;user=7620QAMAAAAJ" target="_blank" rel="noopener">Prof. Nenghai Yu</a>
+                </dd>
+              </div>
+              <div>
+                <dt>Research</dt>
+                <dd>LLM evaluation, agent evaluation, multi-turn dialogue, multimodal reasoning.</dd>
+              </div>
+              <div>
+                <dt>Scholar</dt>
+                <dd><a href="trends.html"><span data-live-citations>317</span> citations &middot; h-index <span data-live-hindex>5</span></a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
       </div>
+    </section>
 
-      <section class="rail-section" aria-label="Profile">
-        <p class="rail-label">Profile</p>
-        <ul class="meta-list meta-list-inline">
-          <li>University of Science and Technology of China</li>
-          <li>Research Intern, HumanLaya</li>
-          <li>Former Algorithm Intern, ByteDance&nbsp;Seed</li>
-          <li>Advisors:
-            <a href="https://scholar.google.com/citations?user=JZjOMdsAAAAJ" target="_blank" rel="noopener">Prof. Qi Chu</a>,
-            <a href="https://scholar.google.com/citations?hl=en&amp;user=7620QAMAAAAJ" target="_blank" rel="noopener">Prof. Nenghai Yu</a>
-          </li>
-        </ul>
-      </section>
-
-      <section class="rail-section" aria-label="Keywords">
-        <p class="rail-label">Keywords</p>
-        <p class="rail-keywords">LLM evaluation, agent evaluation, multi-turn dialogue, multimodal reasoning.</p>
-      </section>
-
-      <section class="rail-section" aria-label="Links">
-        <p class="rail-label">Links</p>
-        <ul class="rail-links">
-          <li><a href="mailto:yangchenghao@mail.ustc.edu.cn">Email</a></li>
-          <li><a href="https://scholar.google.com/citations?user=8RnQ3EEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a></li>
-          <li><a href="https://github.com/Syuchin" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="trends.html">Trends</a></li>
-        </ul>
-      </section>
-
-      <nav class="rail-section rail-nav-section" aria-label="On this page">
-        <ul class="rail-nav">
-          <li><a class="rail-nav-link" href="#overview" data-section-link><span class="nav-index">01</span>Overview</a></li>
-          <li><a class="rail-nav-link" href="#news" data-section-link><span class="nav-index">02</span>News</a></li>
-          <li><a class="rail-nav-link" href="#publications" data-section-link><span class="nav-index">03</span>Publications</a></li>
-          <li><a class="rail-nav-link" href="#experience" data-section-link><span class="nav-index">04</span>Experience</a></li>
-          <li><a class="rail-nav-link" href="#awards" data-section-link><span class="nav-index">05</span>Awards</a></li>
-        </ul>
-      </nav>
-    </aside>
-
-    <div class="main-column" id="main-content">
-      <section class="content-section" id="overview">
-        <div class="section-heading">
-          <h2><span class="section-index">01</span>Overview</h2>
+    <section class="section-block" id="news">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-eyebrow">Timeline</p>
+            <h2 class="section-title">News</h2>
+          </div>
+          <span class="section-meta-count">Recent Updates</span>
         </div>
-        <div class="intro-copy">
-          <p>
-            My research focuses on evaluation of large language models and LLM-based agents. I believe that good evaluation should go beyond ranking — it should reflect how models are actually used and reveal where they fall short in realistic settings, such as multi-turn dialogue, agentic tasks, and multimodal reasoning.
-          </p>
-          <p>
-            I am currently at
-            <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">USTC</a>, advised by
-            <a href="https://scholar.google.com/citations?user=JZjOMdsAAAAJ" target="_blank" rel="noopener">Prof. Qi Chu</a>
-            and
-            <a href="https://scholar.google.com/citations?hl=en&amp;user=7620QAMAAAAJ" target="_blank" rel="noopener">Prof. Nenghai Yu</a>,
-            and a research intern on the Cowork team at
-            <a href="https://humanlaya.com/" target="_blank" rel="noopener">HumanLaya</a> (Mar. 2026 – Present), supervised by
-            <a href="https://randomtutu.github.io/" target="_blank" rel="noopener">Zhoufutu Wen</a>, working on frontier data research.
-            Previously, I was an algorithm intern at ByteDance Seed (Nov. 2024 – Dec. 2025), working on the Seed-Evaluation team.
-          </p>
-          <p>
-            Feel free to reach out if you are interested in collaboration.
-          </p>
-        </div>
-      </section>
 
-      <section class="content-section" id="news">
-        <div class="section-heading">
-          <h2><span class="section-index">02</span>News</h2>
-        </div>
-        <ol class="news-list">
-          <li class="news-item">
-            <div class="news-date">2026-12</div>
-            <div class="news-copy">
-              <p><em>ProfessionalBench</em> was accepted to ICLR 2027, introducing a benchmark for real-world professional workflows spanning 30 subdomains across finance, law, and healthcare.</p>
-              <div class="inline-links">
-                <span class="pub-type pub-type-venue">Accepted</span>
+        <ol class="news-timeline">
+          <li class="news-tl-item is-accepted" data-reveal>
+            <time class="mono-date news-tl-date" datetime="2026-12">2026.12</time>
+            <div class="news-tl-body">
+              <p class="news-tl-text">
+                <span class="venue-pill pill-accepted">ICLR 2027</span>
+                <em>ProfessionalBench</em> was accepted to <strong>ICLR 2027</strong>, introducing a benchmark for real-world professional workflows spanning 30 subdomains across finance, law, and healthcare.
+              </p>
+              <div class="micro-links">
                 <a href="https://openreview.net/forum?id=BXbgt7pyxc" target="_blank" rel="noopener">Paper</a>
               </div>
             </div>
           </li>
-          <li class="news-item">
-            <div class="news-date">2026-12</div>
-            <div class="news-copy">
-              <p><em>DeliverBench</em> was accepted to ICLR 2027, evaluating AI agents on multi-stage professional project delivery across 11 expert-reconstructed projects and 150 interdependent subtasks.</p>
-              <div class="inline-links">
-                <span class="pub-type pub-type-venue">Accepted</span>
+
+          <li class="news-tl-item is-accepted" data-reveal>
+            <time class="mono-date news-tl-date" datetime="2026-12">2026.12</time>
+            <div class="news-tl-body">
+              <p class="news-tl-text">
+                <span class="venue-pill pill-accepted">ICLR 2027</span>
+                <em>DeliverBench</em> was accepted to <strong>ICLR 2027</strong>, evaluating AI agents on multi-stage professional project delivery across 11 expert-reconstructed projects and 150 interdependent subtasks.
+              </p>
+              <div class="micro-links">
                 <a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">Paper</a>
                 <a href="https://deliverbench.github.io/" target="_blank" rel="noopener">Project</a>
                 <a href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
@@ -177,462 +209,604 @@
               </div>
             </div>
           </li>
-          <li class="news-item">
-            <div class="news-date">2026-08</div>
-            <div class="news-copy">
-              <p><em>Agent4Weakness</em> was accepted to EMNLP 2026 Findings, introducing a multi-agent framework for in-depth model weakness discovery from evaluation traces.</p>
-              <div class="inline-links">
-                <span class="pub-type pub-type-venue">Accepted</span>
+
+          <li class="news-tl-item is-accepted" data-reveal>
+            <time class="mono-date news-tl-date" datetime="2026-08">2026.08</time>
+            <div class="news-tl-body">
+              <p class="news-tl-text">
+                <span class="venue-pill pill-accepted">EMNLP 2026</span>
+                <em>Agent4Weakness</em> was accepted to <strong>EMNLP 2026 Findings</strong>, introducing a multi-agent framework for in-depth model weakness discovery from evaluation traces.
+              </p>
+              <div class="micro-links">
                 <a href="https://openreview.net/forum?id=UXD52mHS3U" target="_blank" rel="noopener">Paper</a>
               </div>
             </div>
           </li>
-          <li class="news-item">
-            <div class="news-date">2026-05</div>
-            <div class="news-copy">
-              <p><em>WorldTravel</em> was accepted to ICML 2026 as a poster, presenting a realistic multimodal travel-planning benchmark spanning 150 real-world scenarios and 2,000+ rendered webpages.</p>
-              <div class="inline-links">
-                <span class="pub-type pub-type-venue">Accepted</span>
+
+          <li class="news-tl-item is-accepted" data-reveal>
+            <time class="mono-date news-tl-date" datetime="2026-05">2026.05</time>
+            <div class="news-tl-body">
+              <p class="news-tl-text">
+                <span class="venue-pill pill-accepted">ICML 2026</span>
+                <em>WorldTravel</em> was accepted to <strong>ICML 2026</strong> as a poster, presenting a realistic multimodal travel-planning benchmark spanning 150 real-world scenarios and 2,000+ rendered webpages.
+              </p>
+              <div class="micro-links">
                 <a href="https://arxiv.org/abs/2602.08367" target="_blank" rel="noopener">Paper</a>
               </div>
             </div>
           </li>
-          <li class="news-item">
-            <div class="news-date">2026-04</div>
-            <div class="news-copy">
-              <p><em>ExcelBench</em> was released by Humanlaya as a benchmark report for agentic spreadsheet work, evaluating formula construction, formatting control, cross-sheet dependencies, and safe editing.</p>
-              <div class="inline-links">
-                <span class="pub-type">Benchmark</span>
+
+          <li class="news-tl-item" data-reveal>
+            <time class="mono-date news-tl-date" datetime="2026-04">2026.04</time>
+            <div class="news-tl-body">
+              <p class="news-tl-text">
+                <span class="venue-pill">Benchmark</span>
+                <em>ExcelBench</em> was released by Humanlaya as a benchmark report for agentic spreadsheet work, evaluating formula construction, formatting control, cross-sheet dependencies, and safe editing.
+              </p>
+              <div class="micro-links">
                 <a href="https://humanlaya.com/#/blog/excel-bench" target="_blank" rel="noopener">Report</a>
               </div>
             </div>
           </li>
-          <li class="news-item">
-            <div class="news-date">2026-04</div>
-            <div class="news-copy">
-              <p><em>When Agents Look the Same</em> was accepted to ACL 2026 Main Conference, introducing RPS and AGS to quantify distillation-induced similarity in LLM agent tool-use behavior.</p>
-              <div class="inline-links">
-                <span class="pub-type pub-type-venue">Accepted</span>
+
+          <li class="news-tl-item is-accepted" data-reveal>
+            <time class="mono-date news-tl-date" datetime="2026-04">2026.04</time>
+            <div class="news-tl-body">
+              <p class="news-tl-text">
+                <span class="venue-pill pill-accepted">ACL 2026 Main</span>
+                <em>When Agents Look the Same</em> was accepted to <strong>ACL 2026 Main Conference</strong>, introducing RPS and AGS to quantify distillation-induced similarity in LLM agent tool-use behavior.
+              </p>
+              <div class="micro-links">
                 <a href="https://arxiv.org/abs/2604.21255" target="_blank" rel="noopener">Paper</a>
               </div>
             </div>
           </li>
         </ol>
-        <details class="news-archive">
-          <summary>Show older news</summary>
-          <ol class="news-list">
-            <li class="news-item">
-              <div class="news-date">2026-11</div>
-              <div class="news-copy">
-                <p><em>DeliverBench</em> introduced a realistic benchmark for multi-stage professional project delivery, evaluating AI agents across 11 expert-reconstructed projects and 150 evolving subtasks.</p>
-                <div class="inline-links">
-                  <span class="pub-type">arXiv</span>
+
+        <details class="timeline-more" data-reveal>
+          <summary>Earlier timeline (9 updates)</summary>
+          <ol class="news-timeline news-timeline-archive">
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2026-11">2026.11</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill">arXiv</span> <em>DeliverBench</em> introduced a realistic benchmark for multi-stage professional project delivery across 11 expert-reconstructed projects and 150 evolving subtasks.</p>
+                <div class="micro-links">
                   <a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">Paper</a>
-                  <a href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
                   <a href="https://deliverbench.github.io/" target="_blank" rel="noopener">Project</a>
+                  <a href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
                   <a href="https://huggingface.co/datasets/deliverbench/DeliverBench" target="_blank" rel="noopener">Data</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2025-11</div>
-              <div class="news-copy">
-                <p><em>DiscoX</em> introduced an expert-domain discourse-level translation benchmark focused on document coherence, terminology consistency, and cross-sentence faithfulness.</p>
-                <div class="inline-links">
-                  <span class="pub-type">arXiv</span>
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2025-11">2025.11</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill">arXiv</span> <em>DiscoX</em> introduced an expert-domain discourse-level translation benchmark focused on document coherence, terminology consistency, and cross-sentence faithfulness.</p>
+                <div class="micro-links">
                   <a href="https://arxiv.org/abs/2511.10984" target="_blank" rel="noopener">Paper</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2025-11</div>
-              <div class="news-copy">
-                <p><em>MME-CC</em> introduced a multimodal benchmark for cognitive-capacity evaluation that stresses reasoning-intensive visual-language understanding rather than shallow perception.</p>
-                <div class="inline-links">
-                  <span class="pub-type">arXiv</span>
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2025-11">2025.11</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill">arXiv</span> <em>MME-CC</em> introduced a multimodal benchmark for cognitive-capacity evaluation that stresses reasoning-intensive visual-language understanding rather than shallow perception.</p>
+                <div class="micro-links">
                   <a href="https://arxiv.org/abs/2511.03146" target="_blank" rel="noopener">Paper</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2025-09</div>
-              <div class="news-copy">
-                <p><em>FinSearchComp</em> introduced a financial search-and-reasoning benchmark with open data, simulating analyst-style workflows such as time-sensitive retrieval, evidence synthesis, and multi-step investigation.</p>
-                <div class="inline-links">
-                  <span class="pub-type">arXiv</span>
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2025-09">2025.09</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill">arXiv</span> <em>FinSearchComp</em> introduced a financial search-and-reasoning benchmark with open data, simulating analyst-style workflows such as time-sensitive retrieval, evidence synthesis, and multi-step investigation.</p>
+                <div class="micro-links">
                   <a href="https://arxiv.org/abs/2509.13160" target="_blank" rel="noopener">Paper</a>
                   <a href="https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp" target="_blank" rel="noopener">Data</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2025-09</div>
-              <div class="news-copy">
-                <p><em>MARS-Bench</em> was accepted to EMNLP 2025 Findings as a benchmark for long interactive sports-commentary dialogue, emphasizing motivation transfer, cross-turn dependency, and multi-turn robustness.</p>
-                <div class="inline-links">
-                  <span class="pub-type pub-type-venue">Accepted</span>
+            <li class="news-tl-item is-accepted">
+              <time class="mono-date news-tl-date" datetime="2025-09">2025.09</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill pill-accepted">EMNLP 2025</span> <em>MARS-Bench</em> was accepted to <strong>EMNLP 2025 Findings</strong> as a benchmark for long interactive sports-commentary dialogue, emphasizing motivation transfer, cross-turn dependency, and multi-turn robustness.</p>
+                <div class="micro-links">
                   <a href="https://arxiv.org/abs/2505.23810" target="_blank" rel="noopener">Paper</a>
                   <a href="https://syuchin.github.io/MARS-Bench/" target="_blank" rel="noopener">Project</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2025-02</div>
-              <div class="news-copy">
-                <p><em>CryptoX</em> introduced a compositional reasoning benchmark for LLMs, using cryptography-inspired structure to isolate reasoning gaps that broad QA evaluations often obscure.</p>
-                <div class="inline-links">
-                  <span class="pub-type">arXiv</span>
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2025-02">2025.02</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill">arXiv</span> <em>CryptoX</em> introduced a compositional reasoning benchmark for LLMs, using cryptography-inspired structure to isolate reasoning gaps that broad QA evaluations often obscure.</p>
+                <div class="micro-links">
                   <a href="https://arxiv.org/abs/2502.07813" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/multimodal-art-projection/CryptoX" target="_blank" rel="noopener">Code</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2025-01</div>
-              <div class="news-copy">
-                <p><em>Hello Again!</em> was accepted to NAACL 2025 for its study of long-term personalized dialogue with memory retrieval and dynamic persona modeling across sessions.</p>
-                <div class="inline-links">
-                  <span class="pub-type">Accepted</span>
+            <li class="news-tl-item is-accepted">
+              <time class="mono-date news-tl-date" datetime="2025-01">2025.01</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text"><span class="venue-pill pill-accepted">NAACL 2025</span> <em>Hello Again!</em> was accepted to <strong>NAACL 2025</strong> for its study of long-term personalized dialogue with memory retrieval and dynamic persona modeling across sessions.</p>
+                <div class="micro-links">
                   <a href="https://aclanthology.org/2025.naacl-long.272/" target="_blank" rel="noopener">Paper</a>
                 </div>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2024-06</div>
-              <div class="news-copy">
-                <p>The preprint version of <em>Hello Again!</em> introduced a model-agnostic personalized dialogue agent for long-term memory and persona-aware interaction.</p>
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2024-06">2024.06</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text">The preprint version of <em>Hello Again!</em> introduced a model-agnostic personalized dialogue agent for long-term memory and persona-aware interaction.</p>
               </div>
             </li>
-            <li class="news-item">
-              <div class="news-date">2023-12</div>
-              <div class="news-copy">
-                <p>Joined LDS Lab at USTC and began research on LLM evaluation, dialogue systems, and safety-oriented questions.</p>
+            <li class="news-tl-item">
+              <time class="mono-date news-tl-date" datetime="2023-12">2023.12</time>
+              <div class="news-tl-body">
+                <p class="news-tl-text">Joined LDS Lab at USTC and began research on LLM evaluation, dialogue systems, and safety-oriented questions.</p>
               </div>
             </li>
           </ol>
         </details>
-      </section>
+      </div>
+    </section>
 
-      <section class="content-section" id="publications">
-        <div class="section-heading">
-          <h2><span class="section-index">03</span>Publications</h2>
-          <div class="pub-filters" role="group" aria-label="Filter publications">
-            <button class="pub-filter is-active" type="button" data-pub-filter="all" aria-pressed="true">All <span class="pub-filter-count">12</span></button>
-            <button class="pub-filter" type="button" data-pub-filter="lead" aria-pressed="false">Lead author <span class="pub-filter-count">7</span></button>
+    <section class="section-block" id="publications">
+      <div class="container">
+        <div class="section-head pub-section-head" data-reveal>
+          <div>
+            <p class="section-eyebrow">Publications</p>
+            <h2 class="section-title">Selected &amp; Complete Works</h2>
           </div>
+          <p class="pub-legend-inline"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> First or co-first author &middot; <strong>*</strong> Equal contribution &middot; <strong>&dagger;</strong> Corresponding</p>
         </div>
 
-        <p class="pub-legend"><i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i> = first author or co-first author.</p>
+        <div class="filter-bar" role="group" aria-label="Filter publications" data-reveal>
+          <button class="filter-chip is-active" type="button" data-pub-filter="all" aria-pressed="true">All <span>12</span></button>
+          <button class="filter-chip" type="button" data-pub-filter="lead" aria-pressed="false"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> Lead Author <span>7</span></button>
+          <button class="filter-chip" type="button" data-pub-filter="workflow" aria-pressed="false">Workflow &amp; Delivery <span>4</span></button>
+          <button class="filter-chip" type="button" data-pub-filter="diagnosis" aria-pressed="false">Behavioral Diagnosis <span>2</span></button>
+          <button class="filter-chip" type="button" data-pub-filter="multimodal" aria-pressed="false">Dialogue &amp; Multimodal <span>6</span></button>
+          <button class="filter-chip" type="button" data-pub-filter="preprint" aria-pressed="false">Preprints <span>3</span></button>
+        </div>
 
-        <div class="subsection" data-pub-group>
-          <p class="subsection-label">Published &amp; Accepted</p>
-          <ol class="pub-list">
-            <li class="pub-row">
-              <div class="pub-side">
-                <span class="pub-year">2027</span>
-                <span class="pub-type pub-type-venue">ICLR</span>
+        <div class="year-band" data-year-group="2027">
+          <div class="year-rail">
+            <span class="year-display">2027</span>
+          </div>
+          <ol class="pub-stack">
+            <li class="pub-entry" data-topic="workflow" data-kind="conference" data-cite-key="chen2027professionalbench" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">ICLR 2027</span>
+                <span class="meta-pill">Core Contributor</span>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://openreview.net/forum?id=BXbgt7pyxc" target="_blank" rel="noopener">ProfessionalBench: Benchmarking AI Agents on Real-World Professional Workflows</a></h3>
-                <p class="pub-authors">Mingju Chen, Yumou Liu, <strong><u>Chenghao Yang</u></strong>, Zijie Wang, Qianyu Yang, Tiliang Duan, Qiyu Cai, Yeqian Liu, Jiayun Dong, Jianlan Ma, Yanglihong Xiao, Lu Xu, Tian Gao, Shiji Zhou, Zhoufutu Wen, et al.</p>
-                <p class="pub-meta">ICLR 2027 · Core Contributor</p>
-                <div class="pub-links">
+              <h3 class="pub-title"><a href="https://openreview.net/forum?id=BXbgt7pyxc" target="_blank" rel="noopener">ProfessionalBench: Benchmarking AI Agents on Real-World Professional Workflows</a></h3>
+              <p class="pub-authors">Mingju Chen, Yumou Liu, <strong>Chenghao Yang</strong>, Zijie Wang, Qianyu Yang, Tiliang Duan, Qiyu Cai, Yeqian Liu, Jiayun Dong, Jianlan Ma, Yanglihong Xiao, Lu Xu, Tian Gao, Shiji Zhou, Zhoufutu Wen, et al.</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://openreview.net/forum?id=BXbgt7pyxc" target="_blank" rel="noopener">Paper</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row">
-              <div class="pub-side">
-                <span class="pub-year">2027</span>
-                <span class="pub-type pub-type-venue">ICLR</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{chen2027professionalbench,
+  title={ProfessionalBench: Benchmarking AI Agents on Real-World Professional Workflows},
+  author={Chen, Mingju and Liu, Yumou and Yang, Chenghao and Wang, Zijie and Yang, Qianyu and others},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://openreview.net/forum?id=BXbgt7pyxc}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects</a></h3>
-                <p class="pub-authors">Yumou Liu, Mingju Chen, Zhoufutu Wen, Qianyu Yang, Zijie Wang, Sihan Chen, Yeqian Liu, <strong><u>Chenghao Yang</u></strong>, Tiliang Duan, Qiyu Cai, Yanglihong Xiao, Jiayun Dong, Jianlan Ma, Shenhao Miao, Yuhan Cao, Lu Xu, Que Shen, Tian Gao, Ziyu Liang, Eric Yang, Ge Zhang, Jianpeng Jiao, Xuanhe Zhou, Fan Wu</p>
-                <p class="pub-meta">ICLR 2027 · Core Contributor</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="workflow" data-kind="conference" data-cite-key="liu2027deliverbench" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">ICLR 2027</span>
+                <span class="meta-pill">Core Contributor</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.03412" target="_blank" rel="noopener">DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects</a></h3>
+              <p class="pub-authors">Yumou Liu, Mingju Chen, Zhoufutu Wen, Qianyu Yang, Zijie Wang, Sihan Chen, Yeqian Liu, <strong>Chenghao Yang</strong>, Tiliang Duan, Qiyu Cai, Yanglihong Xiao, Jiayun Dong, Jianlan Ma, Shenhao Miao, Yuhan Cao, Lu Xu, Que Shen, Tian Gao, Ziyu Liang, Eric Yang, Ge Zhang, Jianpeng Jiao, Xuanhe Zhou, Fan Wu</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2611.03412" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/theseus-labs-rsi/deliverbench" target="_blank" rel="noopener">Code</a>
                   <a href="https://deliverbench.github.io/" target="_blank" rel="noopener">Project</a>
                   <a href="https://huggingface.co/datasets/deliverbench/DeliverBench" target="_blank" rel="noopener">Data</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2026</span>
-                <span class="pub-type pub-type-venue">ICML</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{liu2027deliverbench,
+  title={DeliverBench: Benchmarking AI Agents on Delivering Realistic Multi-Stage Professional Projects},
+  author={Liu, Yumou and Chen, Mingju and Wen, Zhoufutu and Yang, Qianyu and Wang, Zijie and Chen, Sihan and Liu, Yeqian and Yang, Chenghao and others},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://arxiv.org/abs/2611.03412}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://arxiv.org/abs/2602.08367" target="_blank" rel="noopener">WorldTravel: A Realistic Multimodal Travel-Planning Benchmark with Tightly Coupled Constraints</a>
-                </h3>
-                <p class="pub-authors">Zexuan Wang<sup>*</sup>, <strong><u>Chenghao Yang</u></strong><sup>*</sup>, Yingqi Que, Zhenzhu Yang, Huaqing Yuan, Yiwen Wang, Zhengxuan Jiang, Shengjie Fang, Zhenhe Wu, Zhaohui Wang, Zhixin Yao, Jiashuo Liu, Jincheng Ren, Yuzhen Li, Yang Yang, Jiaheng Liu, Jian Yang, Zaiyuan Wang, Ge Zhang, Zhoufutu Wen<sup>†</sup>, Wenhao Huang</p>
-                <p class="pub-meta">ICML 2026 Poster · *&nbsp;equal contribution · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+            </li>
+          </ol>
+        </div>
+
+        <div class="year-band" data-year-group="2026">
+          <div class="year-rail">
+            <span class="year-display">2026</span>
+          </div>
+          <ol class="pub-stack">
+            <li class="pub-entry" data-topic="multimodal" data-kind="conference" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">ICML 2026 Poster</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> Co-First Author</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2602.08367" target="_blank" rel="noopener">WorldTravel: A Realistic Multimodal Travel-Planning Benchmark with Tightly Coupled Constraints</a></h3>
+              <p class="pub-authors">Zexuan Wang<sup>*</sup>, <strong>Chenghao Yang</strong><sup>*</sup>, Yingqi Que, Zhenzhu Yang, Huaqing Yuan, Yiwen Wang, Zhengxuan Jiang, Shengjie Fang, Zhenhe Wu, Zhaohui Wang, Zhixin Yao, Jiashuo Liu, Jincheng Ren, Yuzhen Li, Yang Yang, Jiaheng Liu, Jian Yang, Zaiyuan Wang, Ge Zhang, Zhoufutu Wen<sup>&dagger;</sup>, Wenhao Huang</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2602.08367" target="_blank" rel="noopener">Paper</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2026</span>
-                <span class="pub-type pub-type-venue">ACL</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{wang2026worldtravel,
+  title={WorldTravel: A Realistic Multimodal Travel-Planning Benchmark with Tightly Coupled Constraints},
+  author={Wang, Zexuan and Yang, Chenghao and Que, Yingqi and others},
+  booktitle={International Conference on Machine Learning (ICML)},
+  year={2026},
+  url={https://arxiv.org/abs/2602.08367}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://arxiv.org/abs/2604.21255" target="_blank" rel="noopener">When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behaviors</a>
-                </h3>
-                <p class="pub-authors"><strong><u>Chenghao Yang</u></strong>, Yuning Zhang, Zhoufutu Wen<sup>†</sup>, Tao Gong<sup>†</sup>, Jiaheng Liu, Qi Chu, Nenghai Yu</p>
-                <p class="pub-meta">ACL 2026 Main Conference · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="diagnosis" data-kind="conference" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">ACL 2026 Main</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> First Author</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2604.21255" target="_blank" rel="noopener">When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behaviors</a></h3>
+              <p class="pub-authors"><strong>Chenghao Yang</strong>, Yuning Zhang, Zhoufutu Wen<sup>&dagger;</sup>, Tao Gong<sup>&dagger;</sup>, Jiaheng Liu, Qi Chu, Nenghai Yu</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2604.21255" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/Syuchin/AgentEcho" target="_blank" rel="noopener">Code</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2026</span>
-                <span class="pub-type pub-type-venue">EMNLP</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{yang2026whenagents,
+  title={When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behaviors},
+  author={Yang, Chenghao and Zhang, Yuning and Wen, Zhoufutu and Gong, Tao and Liu, Jiaheng and Chu, Qi and Yu, Nenghai},
+  booktitle={Proceedings of the Annual Meeting of the Association for Computational Linguistics (ACL)},
+  year={2026},
+  url={https://arxiv.org/abs/2604.21255}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://openreview.net/forum?id=UXD52mHS3U" target="_blank" rel="noopener">Agent4Weakness: An Agentic Framework for In-Depth Model Weakness Discovery</a>
-                </h3>
-                <p class="pub-authors">Xuanliang Zhang<sup>*</sup>, <strong><u>Chenghao Yang</u></strong><sup>*</sup>, Zhoufutu Wen<sup>†</sup>, Dingzirui Wang, Ge Zhang, Xiying Zhao, Tianren Feng, Jianpeng Jiao, Jingkai Liu, Zaiyuan Wang, Zuo Wang, Wenya Wu, Zhou Huan, Jin Chen, Wenhao Huang, Qingfu Zhu, Wanxiang Che</p>
-                <p class="pub-meta">EMNLP 2026 Findings · *&nbsp;equal contribution · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="diagnosis" data-kind="conference" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">EMNLP 2026 Findings</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> Co-First Author</span>
+              </div>
+              <h3 class="pub-title"><a href="https://openreview.net/forum?id=UXD52mHS3U" target="_blank" rel="noopener">Agent4Weakness: An Agentic Framework for In-Depth Model Weakness Discovery</a></h3>
+              <p class="pub-authors">Xuanliang Zhang<sup>*</sup>, <strong>Chenghao Yang</strong><sup>*</sup>, Zhoufutu Wen<sup>&dagger;</sup>, Dingzirui Wang, Ge Zhang, Xiying Zhao, Tianren Feng, Jianpeng Jiao, Jingkai Liu, Zaiyuan Wang, Zuo Wang, Wenya Wu, Zhou Huan, Jin Chen, Wenhao Huang, Qingfu Zhu, Wanxiang Che</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://openreview.net/forum?id=UXD52mHS3U" target="_blank" rel="noopener">Paper</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row">
-              <div class="pub-side">
-                <span class="pub-year">2026</span>
-                <span class="pub-type pub-type-venue">ICLR</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{zhang2026agent4weakness,
+  title={Agent4Weakness: An Agentic Framework for In-Depth Model Weakness Discovery},
+  author={Zhang, Xuanliang and Yang, Chenghao and Wen, Zhoufutu and others},
+  booktitle={Findings of EMNLP},
+  year={2026},
+  url={https://openreview.net/forum?id=UXD52mHS3U}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2509.13160" target="_blank" rel="noopener">FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning</a></h3>
-                <p class="pub-authors">Liang Hu, Jianpeng Jiao, Jiashuo Liu, Yanle Ren, Zhoufutu Wen, Kaiyuan Zhang, Xuanliang Zhang, Xiang Gao, Tianci He, Fei Hu, Yali Liao, Zaiyuan Wang, <strong><u>Chenghao Yang</u></strong>, Qianyu Yang, Mingren Yin, Zhiyuan Zeng, Ge Zhang, Xinyi Zhang, Xiying Zhao, Zhenwei Zhu, Hongseok Namkoong, Wenhao Huang, Yuwen Tang</p>
-                <p class="pub-meta">ICLR 2026 Poster · ByteDance Seed</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="workflow" data-kind="conference" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">ICLR 2026 Poster</span>
+                <span class="meta-pill">ByteDance Seed</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2509.13160" target="_blank" rel="noopener">FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning</a></h3>
+              <p class="pub-authors">Liang Hu, Jianpeng Jiao, Jiashuo Liu, Yanle Ren, Zhoufutu Wen, Kaiyuan Zhang, Xuanliang Zhang, Xiang Gao, Tianci He, Fei Hu, Yali Liao, Zaiyuan Wang, <strong>Chenghao Yang</strong>, Qianyu Yang, Mingren Yin, Zhiyuan Zeng, Ge Zhang, Xinyi Zhang, Xiying Zhao, Zhenwei Zhu, Hongseok Namkoong, Wenhao Huang, Yuwen Tang</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2509.13160" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/randomtutu/FinSearchComp" target="_blank" rel="noopener">Code</a>
                   <a href="https://randomtutu.github.io/FinSearchComp/" target="_blank" rel="noopener">Project</a>
                   <a href="https://huggingface.co/datasets/ByteSeedXpert/FinSearchComp" target="_blank" rel="noopener">Data</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row">
-              <div class="pub-side">
-                <span class="pub-year">2026</span>
-                <span class="pub-type pub-type-venue">ICLR</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{hu2026finsearchcomp,
+  title={FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning},
+  author={Hu, Liang and Jiao, Jianpeng and Liu, Jiashuo and others},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2026},
+  url={https://arxiv.org/abs/2509.13160}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2511.10984" target="_blank" rel="noopener">DiscoX: Benchmarking Discourse-Level Translation in Expert Domains</a></h3>
-                <p class="pub-authors">Xiying Zhao, Zhoufutu Wen, Zhixuan Chen, Jingzhe Ding, Jianpeng Jiao, Shuai Li, Xi Li, Danni Liang, Shengda Long, Qianqian Liu, Xianbo Wu, Hongwan Gao, Xiang Gao, Liang Hu, Jiashuo Liu, Mengyun Liu, Weiran Shi, <strong><u>Chenghao Yang</u></strong>, Qianyu Yang, Xuanliang Zhang, Ge Zhang, Wenhao Huang</p>
-                <p class="pub-meta">ICLR 2026 Poster · ByteDance Seed</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="multimodal" data-kind="conference" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">ICLR 2026 Poster</span>
+                <span class="meta-pill">ByteDance Seed</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2511.10984" target="_blank" rel="noopener">DiscoX: Benchmarking Discourse-Level Translation in Expert Domains</a></h3>
+              <p class="pub-authors">Xiying Zhao, Zhoufutu Wen, Zhixuan Chen, Jingzhe Ding, Jianpeng Jiao, Shuai Li, Xi Li, Danni Liang, Shengda Long, Qianqian Liu, Xianbo Wu, Hongwan Gao, Xiang Gao, Liang Hu, Jiashuo Liu, Mengyun Liu, Weiran Shi, <strong>Chenghao Yang</strong>, Qianyu Yang, Xuanliang Zhang, Ge Zhang, Wenhao Huang</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2511.10984" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/ByteDance-Seed/DiscoX" target="_blank" rel="noopener">Code</a>
                   <a href="https://randomtutu.github.io/DiscoX/" target="_blank" rel="noopener">Project</a>
                   <a href="https://huggingface.co/datasets/ByteDance-Seed/DiscoX" target="_blank" rel="noopener">Data</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2025</span>
-                <span class="pub-type pub-type-venue">NAACL</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{zhao2026discox,
+  title={DiscoX: Benchmarking Discourse-Level Translation in Expert Domains},
+  author={Zhao, Xiying and Wen, Zhoufutu and Chen, Zhixuan and others},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2026},
+  url={https://arxiv.org/abs/2511.10984}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://aclanthology.org/2025.naacl-long.272/" target="_blank" rel="noopener">Hello Again! LLM-powered Personalized Agent for Long-term Dialogue</a>
-                </h3>
-                <p class="pub-authors">Hao Li<sup>*</sup>, <strong><u>Chenghao Yang</u></strong><sup>*</sup>, An Zhang<sup>†</sup>, Yang Deng, Xiang Wang, Tat-Seng Chua</p>
-                <p class="pub-meta">NAACL 2025 (Long Paper) · *&nbsp;equal contribution · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="workflow" data-kind="preprint" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill">Benchmark Report 2026</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> First Author</span>
+                <span class="meta-pill">Humanlaya</span>
+              </div>
+              <h3 class="pub-title"><a href="https://humanlaya.com/#/blog/excel-bench" target="_blank" rel="noopener">ExcelBench: Evaluating how far models can go in agentic spreadsheet work</a></h3>
+              <p class="pub-authors"><strong>Chenghao Yang</strong>, Yanglihong Xiao, Zijie Wang, Zhendong Yu, Tao Peng, Zaiyuan Wang, Jinhu Feng, Chao Xia, Peng Chen, Baozhi Liu, Qianliang Huang, Jianpeng Jiao<sup>&dagger;</sup>, Zhoufutu Wen<sup>&dagger;</sup></p>
+              <div class="pub-bottom">
+                <div class="micro-links">
+                  <a href="https://humanlaya.com/#/blog/excel-bench" target="_blank" rel="noopener">Report</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
+                </div>
+              </div>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@techreport{yang2026excelbench,
+  title={ExcelBench: Evaluating how far models can go in agentic spreadsheet work},
+  author={Yang, Chenghao and Xiao, Yanglihong and Wang, Zijie and others},
+  institution={Humanlaya},
+  year={2026},
+  url={https://humanlaya.com/#/blog/excel-bench}
+}</code></pre>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="year-band" data-year-group="2025">
+          <div class="year-rail">
+            <span class="year-display">2025</span>
+          </div>
+          <ol class="pub-stack">
+            <li class="pub-entry" data-topic="multimodal" data-kind="conference" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">NAACL 2025 Long</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> Co-First Author</span>
+                <span class="meta-pill">236+ citations</span>
+              </div>
+              <h3 class="pub-title"><a href="https://aclanthology.org/2025.naacl-long.272/" target="_blank" rel="noopener">Hello Again! LLM-powered Personalized Agent for Long-term Dialogue</a></h3>
+              <p class="pub-authors">Hao Li<sup>*</sup>, <strong>Chenghao Yang</strong><sup>*</sup>, An Zhang<sup>&dagger;</sup>, Yang Deng, Xiang Wang, Tat-Seng Chua</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://aclanthology.org/2025.naacl-long.272.pdf" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/leolee99/LD-Agent" target="_blank" rel="noopener">Code</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2025</span>
-                <span class="pub-type pub-type-venue">EMNLP</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{li2025helloagain,
+  title={Hello Again! LLM-powered Personalized Agent for Long-term Dialogue},
+  author={Li, Hao and Yang, Chenghao and Zhang, An and Deng, Yang and Wang, Xiang and Chua, Tat-Seng},
+  booktitle={Proceedings of NAACL},
+  year={2025},
+  url={https://aclanthology.org/2025.naacl-long.272/}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://arxiv.org/abs/2505.23810" target="_blank" rel="noopener">MARS-Bench: A Multi-turn Athletic Real-world Scenario Benchmark for Dialogue Evaluation</a>
-                </h3>
-                <p class="pub-authors"><strong><u>Chenghao Yang</u></strong><sup>*</sup>, Yinbo Luo<sup>*</sup>, Zhoufutu Wen<sup>†</sup>, Qi Chu<sup>†</sup>, Tao Gong, Longxiang Liu, Kaiyuan Zhang, Jianpeng Jiao, Ge Zhang, Wenhao Huang, Nenghai Yu</p>
-                <p class="pub-meta">EMNLP 2025 Findings · *&nbsp;equal contribution · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="multimodal" data-kind="conference" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill pill-accepted">EMNLP 2025 Findings</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> Co-First Author</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2505.23810" target="_blank" rel="noopener">MARS-Bench: A Multi-turn Athletic Real-world Scenario Benchmark for Dialogue Evaluation</a></h3>
+              <p class="pub-authors"><strong>Chenghao Yang</strong><sup>*</sup>, Yinbo Luo<sup>*</sup>, Zhoufutu Wen<sup>&dagger;</sup>, Qi Chu<sup>&dagger;</sup>, Tao Gong, Longxiang Liu, Kaiyuan Zhang, Jianpeng Jiao, Ge Zhang, Wenhao Huang, Nenghai Yu</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2505.23810" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/Syuchin/MARS-Bench" target="_blank" rel="noopener">Code</a>
                   <a href="https://syuchin.github.io/MARS-Bench/" target="_blank" rel="noopener">Project</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@inproceedings{yang2025marsbench,
+  title={MARS-Bench: A Multi-turn Athletic Real-world Scenario Benchmark for Dialogue Evaluation},
+  author={Yang, Chenghao and Luo, Yinbo and Wen, Zhoufutu and Chu, Qi and others},
+  booktitle={Findings of EMNLP},
+  year={2025},
+  url={https://arxiv.org/abs/2505.23810}
+}</code></pre>
+              </div>
             </li>
-          </ol>
-        </div>
 
-        <div class="subsection" data-pub-group>
-          <p class="subsection-label">Preprints &amp; Manuscripts</p>
-          <ol class="pub-list">
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2026</span>
-                <span class="pub-type">Benchmark</span>
+            <li class="pub-entry" data-topic="multimodal" data-kind="preprint" data-lead="true" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill">arXiv 2025</span>
+                <span class="lead-pill"><i class="fa-solid fa-star star-icon" aria-hidden="true"></i> Co-First Author</span>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://humanlaya.com/#/blog/excel-bench" target="_blank" rel="noopener">ExcelBench: Evaluating how far models can go in agentic spreadsheet work</a>
-                </h3>
-                <p class="pub-authors"><strong><u>Chenghao Yang</u></strong>, Yanglihong Xiao, Zijie Wang, Zhendong Yu, Tao Peng, Zaiyuan Wang, Jinhu Feng, Chao Xia, Peng Chen, Baozhi Liu, Qianliang Huang, Jianpeng Jiao<sup>†</sup>, Zhoufutu Wen<sup>†</sup></p>
-                <p class="pub-meta">Humanlaya benchmark report, 2026 · core contribution / first author · †&nbsp;corresponding author</p>
-                <div class="pub-links">
-                  <a href="https://humanlaya.com/#/blog/excel-bench" target="_blank" rel="noopener">Report</a>
-                </div>
-              </div>
-            </li>
-            <li class="pub-row" data-lead="true">
-              <div class="pub-side">
-                <span class="pub-year">2025</span>
-                <span class="pub-type">arXiv</span>
-              </div>
-              <div class="pub-body">
-                <h3 class="pub-title pub-title-highlight">
-                  <i class="fa-solid fa-star pub-title-marker" aria-hidden="true"></i>
-                  <span class="visually-hidden">Lead authorship. </span>
-                  <a class="pub-title-link" href="https://arxiv.org/abs/2511.03146" target="_blank" rel="noopener">MME-CC: A Challenging Multi-Modal Evaluation Benchmark of Cognitive Capacity</a>
-                </h3>
-                <p class="pub-authors">Kaiyuan Zhang<sup>*</sup>, <strong><u>Chenghao Yang</u></strong><sup>*</sup>, Zhoufutu Wen<sup>†</sup>, Sihang Yuan, Qiuyue Wang, Chaoyi Huang, Guosheng Zhu, He Wang, Huawenyu Lu, Jianing Wen, Jianpeng Jiao, Lishu Luo, Longxiang Liu, Sijin Wu, Xiaolei Zhu, Xuanliang Zhang, Ge Zhang, Yi Lin, Guang Shi, Chaoyou Fu, Wenhao Huang</p>
-                <p class="pub-meta">arXiv 2025 · *&nbsp;equal contribution · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2511.03146" target="_blank" rel="noopener">MME-CC: A Challenging Multi-Modal Evaluation Benchmark of Cognitive Capacity</a></h3>
+              <p class="pub-authors">Kaiyuan Zhang<sup>*</sup>, <strong>Chenghao Yang</strong><sup>*</sup>, Zhoufutu Wen<sup>&dagger;</sup>, Sihang Yuan, Qiuyue Wang, Chaoyi Huang, Guosheng Zhu, He Wang, Huawenyu Lu, Jianing Wen, Jianpeng Jiao, Lishu Luo, Longxiang Liu, Sijin Wu, Xiaolei Zhu, Xuanliang Zhang, Ge Zhang, Yi Lin, Guang Shi, Chaoyou Fu, Wenhao Huang</p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2511.03146" target="_blank" rel="noopener">Paper</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
               </div>
-            </li>
-            <li class="pub-row">
-              <div class="pub-side">
-                <span class="pub-year">2025</span>
-                <span class="pub-type">arXiv</span>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@article{zhang2025mmecc,
+  title={MME-CC: A Challenging Multi-Modal Evaluation Benchmark of Cognitive Capacity},
+  author={Zhang, Kaiyuan and Yang, Chenghao and Wen, Zhoufutu and others},
+  journal={arXiv preprint arXiv:2511.03146},
+  year={2025}
+}</code></pre>
               </div>
-              <div class="pub-body">
-                <h3 class="pub-title"><a href="https://arxiv.org/abs/2502.07813" target="_blank" rel="noopener">CryptoX: Compositional Reasoning Evaluation of Large Language Models</a></h3>
-                <p class="pub-authors">Jiajun Shi<sup>*</sup>, Chaoren Wei<sup>*</sup>, Liqun Yang<sup>*</sup>, Zekun Moore Wang, <strong><u>Chenghao Yang</u></strong>, Ge Zhang, Stephen Huang, Tao Peng, Jian Yang<sup>†</sup>, Zhoufutu Wen<sup>†</sup></p>
-                <p class="pub-meta">arXiv 2025 · *&nbsp;equal contribution · †&nbsp;corresponding author</p>
-                <div class="pub-links">
+            </li>
+
+            <li class="pub-entry" data-topic="multimodal" data-kind="preprint" data-reveal>
+              <div class="pub-badges">
+                <span class="venue-pill">arXiv 2025</span>
+              </div>
+              <h3 class="pub-title"><a href="https://arxiv.org/abs/2502.07813" target="_blank" rel="noopener">CryptoX: Compositional Reasoning Evaluation of Large Language Models</a></h3>
+              <p class="pub-authors">Jiajun Shi<sup>*</sup>, Chaoren Wei<sup>*</sup>, Liqun Yang<sup>*</sup>, Zekun Moore Wang, <strong>Chenghao Yang</strong>, Ge Zhang, Stephen Huang, Tao Peng, Jian Yang<sup>&dagger;</sup>, Zhoufutu Wen<sup>&dagger;</sup></p>
+              <div class="pub-bottom">
+                <div class="micro-links">
                   <a href="https://arxiv.org/pdf/2502.07813" target="_blank" rel="noopener">Paper</a>
                   <a href="https://github.com/multimodal-art-projection/CryptoX" target="_blank" rel="noopener">Code</a>
                   <a href="https://razor233.github.io/CryptoX/" target="_blank" rel="noopener">Leaderboard</a>
+                  <button class="cite-btn" type="button" data-cite-toggle>Cite</button>
                 </div>
+              </div>
+              <div class="bibtex-drawer" hidden>
+                <div class="bibtex-bar"><span>BibTeX</span><button class="copy-btn" type="button" data-copy-bib>Copy</button></div>
+                <pre><code>@article{shi2025cryptox,
+  title={CryptoX: Compositional Reasoning Evaluation of Large Language Models},
+  author={Shi, Jiajun and Wei, Chaoren and Yang, Liqun and Wang, Zekun Moore and Yang, Chenghao and others},
+  journal={arXiv preprint arXiv:2502.07813},
+  year={2025}
+}</code></pre>
               </div>
             </li>
           </ol>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="content-section" id="experience">
-        <div class="section-heading">
-          <h2><span class="section-index">04</span>Experience</h2>
+    <section class="section-block" id="experience">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-eyebrow">Background</p>
+            <h2 class="section-title">Career &amp; Honors</h2>
+          </div>
         </div>
-        <ol class="ledger">
-          <li class="ledger-row">
-            <div class="ledger-date">2026.03&ndash;</div>
-            <div class="ledger-body">
-              <h3 class="ledger-title">Research Intern</h3>
-              <p class="ledger-org">HumanLaya, Cowork Team</p>
-              <p class="ledger-meta">Beijing, China · Supervised by <a href="https://randomtutu.github.io/" target="_blank" rel="noopener">Zhoufutu Wen</a></p>
-              <p class="ledger-note">Working on frontier data research for LLMs and LLM-based agents.</p>
-            </div>
-          </li>
-          <li class="ledger-row">
-            <div class="ledger-date">2025&ndash;</div>
-            <div class="ledger-body">
-              <h3 class="ledger-title">M.Eng., Cyberspace Security</h3>
-              <p class="ledger-org">University of Science and Technology of China</p>
-              <p class="ledger-meta">Advisors: Prof. Qi Chu &amp; Prof. Nenghai Yu</p>
-              <p class="ledger-note">Research on evaluation of LLMs and LLM-based agents.</p>
-            </div>
-          </li>
-          <li class="ledger-row">
-            <div class="ledger-date">2024.11&ndash;2025.12</div>
-            <div class="ledger-body">
-              <h3 class="ledger-title">Algorithm Intern</h3>
-              <p class="ledger-org">ByteDance Seed, Seed-Evaluation Team</p>
-              <p class="ledger-meta">Beijing, China</p>
-              <p class="ledger-note">Developed realistic evaluation pipelines and benchmark suites for large-model applications.</p>
-            </div>
-          </li>
-          <li class="ledger-row">
-            <div class="ledger-date">2023&ndash;2024</div>
-            <div class="ledger-body">
-              <h3 class="ledger-title">Research Intern</h3>
-              <p class="ledger-org">NExT++ Lab, National University of Singapore</p>
-              <p class="ledger-meta">Remote · Supervised by Research Fellow An Zhang</p>
-            </div>
-          </li>
-          <li class="ledger-row">
-            <div class="ledger-date">2021&ndash;2025</div>
-            <div class="ledger-body">
-              <h3 class="ledger-title">B.Eng., Information Security</h3>
-              <p class="ledger-org">University of Science and Technology of China</p>
-            </div>
-          </li>
-        </ol>
-      </section>
 
-      <section class="content-section" id="awards">
-        <div class="section-heading">
-          <h2><span class="section-index">05</span>Awards</h2>
+        <div class="career-grid">
+          <ol class="career-timeline">
+            <li class="career-item is-active" data-reveal>
+              <div class="career-head">
+                <h3>Research Intern</h3>
+                <span class="mono-date">2026.03 &ndash; Present</span>
+              </div>
+              <p class="career-org">HumanLaya, Cowork Team</p>
+              <p class="career-meta">Beijing, China &middot; Supervised by <a href="https://randomtutu.github.io/" target="_blank" rel="noopener">Zhoufutu Wen</a></p>
+              <p class="career-desc">Working on frontier data research for LLMs and LLM-based agents.</p>
+            </li>
+
+            <li class="career-item is-active" data-reveal>
+              <div class="career-head">
+                <h3>M.Eng., Cyberspace Security</h3>
+                <span class="mono-date">2025 &ndash; Present</span>
+              </div>
+              <p class="career-org">University of Science and Technology of China</p>
+              <p class="career-meta">Advisors: <a href="https://scholar.google.com/citations?user=JZjOMdsAAAAJ" target="_blank" rel="noopener">Prof. Qi Chu</a> &amp; <a href="https://scholar.google.com/citations?hl=en&amp;user=7620QAMAAAAJ" target="_blank" rel="noopener">Prof. Nenghai Yu</a></p>
+              <p class="career-desc">Research on evaluation of LLMs and LLM-based agents.</p>
+            </li>
+
+            <li class="career-item" data-reveal>
+              <div class="career-head">
+                <h3>Algorithm Intern</h3>
+                <span class="mono-date">2024.11 &ndash; 2025.12</span>
+              </div>
+              <p class="career-org">ByteDance Seed, Seed-Evaluation Team</p>
+              <p class="career-meta">Beijing, China</p>
+              <p class="career-desc">Developed realistic evaluation pipelines and benchmark suites for large-model applications.</p>
+            </li>
+
+            <li class="career-item" data-reveal>
+              <div class="career-head">
+                <h3>Research Intern</h3>
+                <span class="mono-date">2023 &ndash; 2024</span>
+              </div>
+              <p class="career-org">NExT++ Lab, National University of Singapore</p>
+              <p class="career-meta">Remote &middot; Supervised by Research Fellow An Zhang</p>
+            </li>
+
+            <li class="career-item" data-reveal>
+              <div class="career-head">
+                <h3>B.Eng., Information Security</h3>
+                <span class="mono-date">2021 &ndash; 2025</span>
+              </div>
+              <p class="career-org">University of Science and Technology of China</p>
+            </li>
+          </ol>
+
+          <aside class="honors-column" id="awards" data-reveal>
+            <div class="honors-card">
+              <p class="card-label">Awards &amp; Honors</p>
+              <ul class="honors-list">
+                <li>
+                  <span class="honor-name">BYD Graduate Scholarship</span>
+                  <span class="honor-meta">USTC &middot; 2026</span>
+                </li>
+                <li>
+                  <span class="honor-name">Outstanding Graduate Award</span>
+                  <span class="honor-meta">USTC &middot; 2025</span>
+                </li>
+                <li>
+                  <span class="honor-name">Wang Xiaomo Talent Program Scholarship &times;4</span>
+                  <span class="honor-meta">USTC &middot; 2021&ndash;2024</span>
+                </li>
+              </ul>
+            </div>
+          </aside>
         </div>
-        <ol class="awards-list">
-          <li class="award-row">
-            <span class="award-name">Outstanding Graduate Award</span>
-            <span class="award-org">USTC</span>
-            <span class="award-year">2025</span>
-          </li>
-          <li class="award-row">
-            <span class="award-name">Wang Xiaomo Talent Program Scholarship ×4</span>
-            <span class="award-org">USTC</span>
-            <span class="award-year">2021&ndash;2024</span>
-          </li>
-        </ol>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-shell">
+    <div class="container footer-inner">
       <div>
-        <p class="footer-title">Chenghao Yang</p>
-        <p class="footer-note">&copy; 2025&ndash;2026 Chenghao Yang</p>
+        <p class="footer-name">Chenghao Yang</p>
+        <p class="footer-meta">&copy; 2025&ndash;2026 Chenghao Yang</p>
       </div>
       <div class="footer-links" aria-label="Footer links">
         <a href="mailto:yangchenghao@mail.ustc.edu.cn">Email</a>
         <a href="https://scholar.google.com/citations?user=8RnQ3EEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
         <a href="https://github.com/Syuchin" target="_blank" rel="noopener">GitHub</a>
         <a href="trends.html">Trends</a>
+        <a href="#overview">Top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=11" defer></script>
 </body>
 </html>

@@ -8,7 +8,7 @@
   <meta name="keywords" content="Chenghao Yang, Citation Trends, Google Scholar, USTC, Academic Metrics">
   <meta name="author" content="Chenghao Yang">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="theme-color" content="#f6f5f2">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://syuchin.github.io/trends.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Chenghao Yang">
@@ -24,95 +24,70 @@
   <link rel="icon" href="data/logos/Logo.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("theme-preference");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (_) {}
+    })();
+  </script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body class="page-trends">
+  <canvas class="bg-field" data-bg-field aria-hidden="true"></canvas>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <header class="site-header" data-site-header>
-    <div class="nav-shell">
-      <a class="brand" href="index.html">Chenghao Yang</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
-        <span class="visually-hidden">Toggle navigation</span>
-        <span class="nav-toggle-bars" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary" data-site-nav>
-        <ul class="site-nav-list">
-          <li><a class="nav-link" href="index.html#overview">Overview</a></li>
-          <li><a class="nav-link" href="index.html#news">News</a></li>
-          <li><a class="nav-link" href="index.html#publications">Publications</a></li>
-          <li><a class="nav-link" href="index.html#experience">Experience</a></li>
-          <li><a class="nav-link" href="index.html#awards">Awards</a></li>
-          <li><a class="nav-link" href="trends.html" aria-current="page">Trends</a></li>
-        </ul>
+  <header class="floating-header" data-site-header>
+    <div class="nav-pill-shell">
+      <a class="nav-brand" href="index.html" aria-label="Chenghao Yang Home">
+        <span>Chenghao Yang</span>
+      </a>
+
+      <nav class="pill-nav" id="site-nav" aria-label="Primary" data-site-nav>
+        <div class="pill-nav-track" data-nav-track>
+          <span class="pill-indicator" data-nav-indicator aria-hidden="true"></span>
+          <a class="pill-link" href="index.html#overview">Overview</a>
+          <a class="pill-link" href="index.html#news">News</a>
+          <a class="pill-link" href="index.html#publications">Publications</a>
+          <a class="pill-link" href="index.html#experience">Career</a>
+          <a class="pill-link is-active" href="trends.html" aria-current="page">Trends</a>
+        </div>
       </nav>
+
+      <div class="nav-controls">
+        <button class="icon-btn" type="button" aria-label="Toggle color theme" data-theme-toggle>
+          <i class="fa-regular fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-regular fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn nav-menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-button>
+          <span class="visually-hidden">Toggle navigation</span>
+          <span class="burger" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="site-shell">
-    <aside class="left-rail">
-      <div class="rail-stack">
-        <img class="rail-photo" src="data/profile.jpg" alt="Portrait of Chenghao Yang" width="124" height="124">
-        <h1 class="rail-name">Chenghao Yang</h1>
-        <p class="rail-role">M.Eng. Student</p>
-        <p class="rail-summary">Research on evaluation of LLMs and LLM-based agents.</p>
+  <main id="main-content">
+    <section class="trends-stage">
+      <div class="container">
+        <p class="section-eyebrow reveal-up" style="--d: 0ms;">Google Scholar Metrics</p>
+        <h1 class="hero-headline reveal-up" style="--d: 60ms;">Citation <em>Trends</em></h1>
+        <p class="trends-sub reveal-up" style="--d: 120ms;">
+          A quantitative view of my publication record alongside the main academic homepage. Citation counts and paper-level metrics refresh automatically from Google Scholar.
+        </p>
+        <p class="helper-text reveal-up" style="--d: 160ms;">Last updated: <span id="trends-last-updated">Loading...</span></p>
       </div>
+    </section>
 
-      <section class="rail-section" aria-label="Profile">
-        <p class="rail-label">Profile</p>
-        <ul class="meta-list meta-list-inline">
-          <li>University of Science and Technology of China</li>
-          <li>Research Intern, HumanLaya</li>
-          <li>Former Algorithm Intern, ByteDance&nbsp;Seed</li>
-          <li>Advisors:
-            <a href="https://scholar.google.com/citations?user=JZjOMdsAAAAJ" target="_blank" rel="noopener">Prof. Qi Chu</a>,
-            <a href="https://scholar.google.com/citations?hl=en&amp;user=7620QAMAAAAJ" target="_blank" rel="noopener">Prof. Nenghai Yu</a>
-          </li>
-        </ul>
-      </section>
-
-      <section class="rail-section" aria-label="Keywords">
-        <p class="rail-label">Keywords</p>
-        <p class="rail-keywords">LLM evaluation, agent evaluation, multi-turn dialogue, multimodal reasoning.</p>
-      </section>
-
-      <section class="rail-section" aria-label="Links">
-        <p class="rail-label">Links</p>
-        <ul class="rail-links">
-          <li><a href="index.html">Homepage</a></li>
-          <li><a href="mailto:yangchenghao@mail.ustc.edu.cn">Email</a></li>
-          <li><a href="https://scholar.google.com/citations?user=8RnQ3EEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a></li>
-          <li><a href="https://github.com/Syuchin" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-      </section>
-
-    </aside>
-
-    <div class="main-column" id="main-content">
-      <section class="content-section">
-        <div class="section-heading">
-          <h2><span class="section-index">01</span>Citation Trends</h2>
-        </div>
-        <div class="intro-copy">
-          <p>
-            This page presents a quantitative view of my publication record alongside the main academic homepage.
-            Citation counts and paper-level metrics are refreshed periodically from Google Scholar.
-          </p>
-          <p class="helper-text">Last updated: <span id="trends-last-updated">Loading...</span></p>
-        </div>
-      </section>
-
-      <section class="content-section">
-        <div class="section-heading">
-          <h2><span class="section-index">02</span>Research Metrics</h2>
-        </div>
-        <div class="stats-strip">
+    <section class="section-block">
+      <div class="container">
+        <div class="stats-strip" data-reveal>
           <div class="stat-cell">
             <p class="stat-label">Total citations</p>
             <p class="stat-value" id="total-citations">--</p>
@@ -121,58 +96,57 @@
           <div class="stat-cell">
             <p class="stat-label">h-index</p>
             <p class="stat-value" id="h-index">--</p>
-            <p class="stat-note">Based on tracked publications</p>
+            <p class="stat-note">Tracked publications</p>
           </div>
           <div class="stat-cell">
-            <p class="stat-label">Publications shown</p>
+            <p class="stat-label">Tracked papers</p>
             <p class="stat-value" id="total-papers">--</p>
-            <p class="stat-note">Shown on this page</p>
+            <p class="stat-note">Listed below</p>
           </div>
           <div class="stat-cell">
             <p class="stat-label">Latest growth</p>
             <p class="stat-value" id="monthly-growth">--</p>
-            <p class="stat-note">Since last update</p>
+            <p class="stat-note">Since last checkpoint</p>
           </div>
         </div>
         <p class="status-message" id="trends-status" hidden>Loading citation data...</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="content-section">
-        <div class="section-heading">
-          <h2><span class="section-index">03</span>Charts</h2>
-        </div>
-        <div class="charts-grid">
-          <div class="framed-block chart-panel">
-            <h3>Citation Growth Over Time</h3>
-            <p>Cumulative citation count across archived checkpoints.</p>
-            <div class="chart-canvas-wrap">
-              <canvas id="citation-trend-chart" aria-label="Citation trend chart"></canvas>
-            </div>
-          </div>
-          <div class="framed-block chart-panel">
-            <h3>Most Cited Papers</h3>
-            <p>Top papers ranked by current citation count.</p>
-            <div class="chart-canvas-wrap">
-              <canvas id="paper-impact-chart" aria-label="Paper impact chart"></canvas>
-            </div>
+    <section class="section-block">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-eyebrow">Growth</p>
+            <h2 class="section-title">Citation Growth Over Time</h2>
           </div>
         </div>
-      </section>
-
-      <section class="content-section">
-        <div class="section-heading">
-          <h2><span class="section-index">04</span>Paper-Level Metrics</h2>
+        <div class="framed-block chart-panel" data-reveal>
+          <div class="chart-canvas-wrap chart-canvas-wide">
+            <canvas id="citation-trend-chart" aria-label="Cumulative citations chart"></canvas>
+          </div>
         </div>
-        <div class="trend-list" id="papers-container" aria-live="polite"></div>
-      </section>
-    </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-eyebrow">Records</p>
+            <h2 class="section-title">Paper-Level Metrics</h2>
+          </div>
+        </div>
+        <div class="trend-list" id="papers-container" aria-live="polite" data-reveal></div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-shell">
+    <div class="container footer-inner">
       <div>
-        <p class="footer-title">Chenghao Yang</p>
-        <p class="footer-note">&copy; 2025&ndash;2026 Chenghao Yang</p>
+        <p class="footer-name">Chenghao Yang</p>
+        <p class="footer-meta">&copy; 2025&ndash;2026 Chenghao Yang</p>
       </div>
       <div class="footer-links" aria-label="Footer links">
         <a href="index.html">Homepage</a>
@@ -183,6 +157,6 @@
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="script.js?v=11" defer></script>
 </body>
 </html>
